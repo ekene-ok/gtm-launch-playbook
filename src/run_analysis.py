@@ -48,6 +48,7 @@ def chart_access(df):
     brand.titles(fig, "Sales-led customers waited days for access",
                  f"Orders with working access within 24 hours. Sales-led median wait: {med:.1f} days")
     brand.credit(fig, "Simulated launch data; queries in sql/")
+    brand.note_after(ax, f"{vals[1]:.0f}%", f"{95 - round(vals[1]):.0f} points under target")
     brand.save(fig, IMG / "01_access_within_24h.png")
 
 

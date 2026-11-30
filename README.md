@@ -10,11 +10,17 @@ This shows how I'd run a product launch across several teams (product, sales, ma
 - **Customers who bought through sales missed all four.** They only got access after their invoice was paid, so the typical customer waited 4.5 days
 - **Waiting hurt.** Customers who waited more than three days were far less likely to start using the add-on, which cost about 43 customers who never got going
 
-![Access within 24 hours](images/01_access_within_24h.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/01_access_within_24h_dark.png">
+  <img alt="Access within 24 hours" src="images/01_access_within_24h.png">
+</picture>
 
 **How to read it:** the bars show the share of orders with working access within 24 hours. Self-serve customers hit 99%; sales-led customers only 32%.
 
-![Activation by wait](images/02_activation_by_wait.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/02_activation_by_wait_dark.png">
+  <img alt="Activation by wait" src="images/02_activation_by_wait.png">
+</picture>
 
 ## What I'd do
 
